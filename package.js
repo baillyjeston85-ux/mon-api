@@ -1,3 +1,0 @@
-{
-  "dependencies": { "express": "^5" }
-}
